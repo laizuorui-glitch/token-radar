@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar: pre-token protocols ranked by implied value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="pulse" aria-hidden="true"></span><h1>TOKEN RADAR</h1></div>
+  <p class="tag">Every protocol whose token does not exist yet, ranked by what that token would be worth.</p>
+  <div class="stats" id="stats"></div>
+</header>
+<main id="board" aria-busy="true">
+  <section class="model" id="model"></section>
+  <section class="controls" id="controls"></section>
+  <section class="detail" id="detail" hidden></section>
+  <section class="tablewrap"><table id="table"></table></section>
+  <section class="live" id="live"></section>
+  <footer class="foot" id="foot"></footer>
+</main>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
